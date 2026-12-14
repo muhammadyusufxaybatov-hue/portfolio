@@ -1,0 +1,160 @@
+(() => {
+  const $ = (id) => document.getElementById(id);
+  const el = (tag, cls, text) => {
+    const n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (text) n.textContent = text;
+    return n;
+  };
+
+  /* ---------- Video oynasi ---------- */
+  const ekran = $("ekran"), joy = $("ekran-joy");
+  const youtubeId = (url) => (url.match(/(?:youtu\.be\/|youtube\.com\/(?:watch\?(?:.*&)?v=|shorts\/|embed\/))([\w-]{11})/) || [])[1];
+
+  function ochish(ish) {
+    const video = (ish.video || "").trim();
+    const yt = youtubeId(video);
+    const fayl = /\.(mp4|webm|mov|m4v)(\?.*)?$/i.test(video);
+
+    // Instagram, TikTok va boshqa havolalar yangi oynada ochiladi
+    if (video && !yt && !fayl) {
+      window.open(video, "_blank", "noopener");
+      return;
+    }
+
+    let n;
+    if (yt) {
+      n = el("iframe");
+      n.src = `https://www.youtube-nocookie.com/embed/${yt}?autoplay=1&rel=0`;
+      n.allow = "autoplay; encrypted-media; fullscreen; picture-in-picture";
+      n.title = ish.nomi;
+    } else if (fayl) {
+      n = el("video");
+      n.src = video;
+      n.poster = ish.rasm;
+      n.controls = n.autoplay = n.playsInline = true;
+    } else {
+      n = el("img");
+      n.src = ish.rasm;
+      n.alt = ish.nomi;
+    }
+    joy.replaceChildren(n);
+    $("ekran-nomi").textContent = ish.nomi;
+    $("ekran-izoh").textContent = video ? ish.izoh : "Video tez orada qo‘yiladi";
+    ekran.showModal();
+  }
+  ekran.addEventListener("close", () => joy.replaceChildren());
+
+  /* ---------- Ishlar ---------- */
+  const IJRO = '<svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5 2.300v15.400a1 1 0 0 0 1.500.9l12.600-7.700a1 1 0 0 0 0-1.800L6.500 1.400A1 1 0 0 0 5 2.300Z"/></svg>';
+  const karta = (ish) => {
+    const b = el("button", "karta");
+    b.type = "button";
+    const r = el("img");
+    r.src = ish.rasm;
+    r.alt = "";
+    r.loading = "lazy";
+    const m = el("span", "karta-matn"), t = el("span"), i = el("span", "ijro");
+    t.append(el("b", "", ish.nomi), el("small", "", ish.izoh));
+    i.innerHTML = IJRO;
+    m.append(t, i);
+    b.append(r, m);
+    b.addEventListener("click", () => ochish(ish));
+    return b;
+  };
+  const [birinchi, ...qolgan] = SAYT.ishlar;
+  const qator = el("div", "galereya-qator");
+  qator.append(...qolgan.map(karta));
+  if (birinchi) $("galereya").append(karta(birinchi), qator);
+
+  /* ---------- Dasturlar va fikrlar ---------- */
+  $("dasturlar").append(...SAYT.dasturlar.map((d) => el("li", "", d)));
+
+  if (SAYT.fikrlarniKorsat && SAYT.fikrlar.length) {
+    $("fikrlar").hidden = false;
+    $("fikr-qator").append(...SAYT.fikrlar.map((f) => {
+      const k = el("figure", "fikr"), c = el("figcaption");
+      c.append(el("b", "", f.ism), el("small", "", f.biznes));
+      k.append(el("blockquote", "", f.matn), c);
+      return k;
+    }));
+  }
+
+  /* ---------- Aloqa ---------- */
+  const toza = (s) => (s || "").trim().replace(/^@/, "");
+  const tg = toza(SAYT.telegram), ig = toza(SAYT.instagram);
+  const tel = (SAYT.telefon || "").trim(), email = (SAYT.email || "").trim();
+  const tgHavola = `https://t.me/${encodeURIComponent(tg)}`;
+
+  for (const [nom, qiymat, namuna, havola] of [
+    ["Telegram", tg && `@${tg}`, "@username", tgHavola],
+    ["Instagram", ig && `@${ig}`, "@username", `https://www.instagram.com/${encodeURIComponent(ig)}/`],
+    ["Telefon", tel, "+998 00 000 00 00", `tel:${tel.replace(/[^\d+]/g, "")}`],
+    ["Email", email, "pochta@manzil.uz", `mailto:${email}`],
+  ]) {
+    const d = el("div"), dd = el("dd");
+    if (qiymat) {
+      const a = el("a", "", qiymat);
+      a.href = havola;
+      if (havola.startsWith("https")) { a.target = "_blank"; a.rel = "noopener"; }
+      dd.append(a);
+    } else {
+      dd.textContent = namuna;
+    }
+    d.append(el("dt", "", nom), dd);
+    $("aloqa-yollari").append(d);
+  }
+  if (tg) {
+    for (const a of document.querySelectorAll("[data-telegram]")) {
+      a.href = tgHavola;
+      a.target = "_blank";
+      a.rel = "noopener";
+    }
+  }
+  $("yil").textContent = new Date().getFullYear();
+
+  /* ---------- Telefon menyusi ---------- */
+  const panel = $("panel");
+  document.querySelector(".menyu-och").addEventListener("click", () => panel.showModal());
+  panel.querySelector("nav").addEventListener("click", (e) => {
+    if (e.target.closest("a")) panel.close();
+  });
+  for (const d of [panel, ekran]) {
+    d.addEventListener("click", (e) => { if (e.target === d) d.close(); });
+  }
+
+  /* ---------- Video chizig'i: 00:03 dan 00:30 gacha ---------- */
+  const surgich = $("surgich"), vaqt = $("vaqt"), bosqich = document.querySelector(".bosqichlar");
+  const BOSH = 3, OXIR = 30;
+  const balandlik = () => Math.max(1, document.documentElement.scrollHeight - innerHeight);
+
+  function chizish() {
+    const p = Math.min(1, Math.max(0, scrollY / balandlik()));
+    const s = BOSH + p * (OXIR - BOSH);
+    const matn = `00:${String(Math.round(s)).padStart(2, "0")}`;
+    surgich.value = (s / OXIR) * 1000;
+    surgich.style.setProperty("--p", `${(s / OXIR) * 100}%`);
+    surgich.setAttribute("aria-valuetext", matn);
+    vaqt.textContent = matn;
+
+    const r = bosqich.getBoundingClientRect();
+    const u = (innerHeight * 0.82 - r.top) / (innerHeight * 0.45);
+    bosqich.style.setProperty("--ulush", Math.min(1, Math.max(0, u)));
+  }
+  let navbat = false;
+  const sorov = () => {
+    if (navbat) return;
+    navbat = true;
+    requestAnimationFrame(() => { navbat = false; chizish(); });
+  };
+  addEventListener("scroll", sorov, { passive: true });
+  addEventListener("resize", sorov);
+  addEventListener("load", chizish);
+  surgich.addEventListener("input", () => {
+    const s = (surgich.value / 1000) * OXIR;
+    const p = Math.max(0, (s - BOSH) / (OXIR - BOSH));
+    scrollTo({ top: p * balandlik(), behavior: "instant" });
+    sorov();
+  });
+  chizish();
+})();
