@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@500&family=Funnel+Sans:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="uslub.css?v=13">
+<link rel="stylesheet" href="uslub.css?v=14">
 </head>
 <body>
 <a class="otish" href="#ishlar">Asosiy qismga o‘tish</a>
@@ -120,7 +120,18 @@
   <img class="aloqa-kadr" src="rasmlar/kinozal.webp" alt="" width="1536" height="1024" loading="lazy">
   <div class="aloqa-bosh">
     <h2 class="ulkan">Videongizni boshlaymiz</h2>
-    <a class="tugma" href="#aloqa-yollari" data-telegram>Telegramda yozish</a>
+    <form class="murojaat" id="murojaat" novalidate>
+      <h3>Murojaat qoldiring</h3>
+      <p class="sokin">Ism va familiyangizni yozing. Telegram ochiladi va xabaringiz tayyor turadi, faqat yuborishni bosasiz.</p>
+      <div class="maydonlar">
+        <label><span>Ism <b aria-hidden="true">*</b></span><input name="ism" autocomplete="given-name" required placeholder="Masalan: Aziz"></label>
+        <label><span>Familiya <b aria-hidden="true">*</b></span><input name="familiya" autocomplete="family-name" required placeholder="Masalan: Karimov"></label>
+        <label class="keng"><span>Telefon <i class="sokin">(ixtiyoriy)</i></span><input name="telefon" type="tel" autocomplete="tel" inputmode="tel" placeholder="+998 __ ___ __ __"></label>
+        <label class="keng"><span>Qanday video kerak? <i class="sokin">(ixtiyoriy)</i></span><textarea name="xabar" rows="3" placeholder="Masalan: kafemiz uchun 3 ta Reels"></textarea></label>
+      </div>
+      <p class="xato" id="murojaat-xato" role="alert" hidden></p>
+      <button class="tugma" type="submit">Telegramda yuborish</button>
+    </form>
   </div>
   <div class="aloqa-past">
     <dl class="aloqa-yollari" id="aloqa-yollari"></dl>
@@ -157,7 +168,7 @@
   <p class="ekran-matn"><strong id="ekran-nomi"></strong><span id="ekran-izoh"></span></p>
 </dialog>
 
-<script src="malumot.js?v=13"></script>
-<script src="sayt.js?v=13"></script>
+<script src="malumot.js?v=14"></script>
+<script src="sayt.js?v=14"></script>
 </body>
 </html>

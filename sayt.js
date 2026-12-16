@@ -117,7 +117,7 @@
   // Hech biri to'ldirilmagan bo'lsa namuna ko'rinadi; aks holda bo'sh qatorlar yashiriladi
   const birortasiBor = Boolean(tg || ig || tel || email);
   for (const [nom, qiymat, namuna, havola] of [
-    ["Telegram", tg && `@${tg}`, "@username", tgHavola],
+    ["Telegram", tg && `@${tg}`, "@username", "#murojaat"],
     ["Instagram", ig && `@${ig}`, "@username", `https://www.instagram.com/${encodeURIComponent(ig)}/`],
     ["Telefon", tel, "+998 00 000 00 00", `tel:${tel.replace(/[^\d+]/g, "")}`],
     ["Email", email, "pochta@manzil.uz", `mailto:${email}`],
@@ -128,6 +128,7 @@
       const a = el("a", "", qiymat);
       a.href = havola;
       if (havola.startsWith("https")) { a.target = "_blank"; a.rel = "noopener"; }
+      if (havola === "#murojaat") a.addEventListener("click", (e) => formagaOt(e));
       dd.append(a);
     } else {
       dd.textContent = namuna;
@@ -135,15 +136,50 @@
     d.append(el("dt", "", nom), dd);
     $("aloqa-yollari").append(d);
   }
-  if (tg) {
-    for (const a of document.querySelectorAll("[data-telegram]")) {
-      a.href = tgHavola;
-      a.target = "_blank";
-      a.rel = "noopener";
-    }
-  }
   const tezTg = $("tezkor-tg"), tezIg = $("tezkor-ig");
-  if (tg) { tezTg.href = tgHavola; tezTg.hidden = false; }
+  if (tg) { tezTg.hidden = false; }
+
+  /* ---------- Murojaat formasi: ism-familiya bilan Telegramga ---------- */
+  const forma = $("murojaat"), xato = $("murojaat-xato");
+  const formagaOt = (e) => {
+    e.preventDefault();
+    forma.scrollIntoView({ behavior: harakatsiz ? "auto" : "smooth", block: "center" });
+    setTimeout(() => forma.elements.ism.focus({ preventScroll: true }), harakatsiz ? 0 : 600);
+  };
+  // Saytdagi barcha "Telegramda yozish" tugmalari avval formaga olib keladi
+  for (const a of [...document.querySelectorAll("[data-telegram]"), tezTg]) {
+    a.href = "#murojaat";
+    a.removeAttribute("target");
+    a.addEventListener("click", formagaOt);
+  }
+  forma.addEventListener("input", (e) => {
+    e.target.removeAttribute("aria-invalid");
+    xato.hidden = true;
+  });
+  forma.addEventListener("submit", (e) => {
+    e.preventDefault();
+    const q = (n) => forma.elements[n].value.trim().replace(/\s+/g, " ");
+    const bosh = ["ism", "familiya"].filter((n) => q(n).length < 2);
+    for (const n of bosh) forma.elements[n].setAttribute("aria-invalid", "true");
+    if (bosh.length) {
+      xato.textContent = "Iltimos, ism va familiyangizni yozing.";
+      xato.hidden = false;
+      forma.elements[bosh[0]].focus();
+      return;
+    }
+    xato.hidden = true;
+    forma.querySelectorAll("[aria-invalid]").forEach((n) => n.removeAttribute("aria-invalid"));
+    const qatorlar = [
+      "Assalomu alaykum, Muhammad Yusuf!",
+      `Ismim: ${q("ism")} ${q("familiya")}`,
+      q("telefon") && `Telefon: ${q("telefon")}`,
+      q("xabar") && `Kerakli video: ${forma.elements.xabar.value.trim()}`,
+      "(Saytingiz orqali yozyapman)",
+    ].filter(Boolean);
+    const matn = qatorlar.join("\n");
+    navigator.clipboard?.writeText(matn).catch(() => {});
+    window.open(`${tgHavola}?text=${encodeURIComponent(matn)}`, "_blank", "noopener");
+  });
   if (ig) { tezIg.href = `https://www.instagram.com/${encodeURIComponent(ig)}/`; tezIg.hidden = false; }
 
   $("yil").textContent = new Date().getFullYear();
