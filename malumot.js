@@ -24,7 +24,7 @@ const SAYT = {
   dasturlar: ["Premiere Pro", "After Effects", "DaVinci Resolve", "CapCut", "Photoshop"],
 
   // Mijozlar fikri. Bo'limni yashirish uchun: fikrlarniKorsat: false
-  fikrlarniKorsat: true,
+  fikrlarniKorsat: false,
   fikrlar: [
     { matn: "Birinchi mijozingizning haqiqiy fikri shu yerda turadi.", ism: "Mijoz ismi", biznes: "Biznes nomi" },
     { matn: "Videodan keyin nima o‘zgargani haqida bir-ikki gap.",     ism: "Mijoz ismi", biznes: "Biznes nomi" },
