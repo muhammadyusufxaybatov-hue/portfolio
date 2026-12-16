@@ -1,5 +1,7 @@
 (() => {
+  document.documentElement.classList.add("js");
   const $ = (id) => document.getElementById(id);
+  const harakatsiz = matchMedia("(prefers-reduced-motion: reduce)").matches;
   const el = (tag, cls, text) => {
     const n = document.createElement(tag);
     if (cls) n.className = cls;
@@ -67,6 +69,25 @@
     m.append(t, i);
     b.append(r, m);
     b.addEventListener("click", () => ochish(ish));
+
+    // Sichqoncha ustiga kelganda kartada video jim o'ynaydi
+    if (ish.parcha && matchMedia("(hover: hover)").matches && !harakatsiz) {
+      let v;
+      b.addEventListener("pointerenter", () => {
+        if (!v) {
+          v = el("video");
+          v.muted = v.loop = v.playsInline = true;
+          v.preload = "none";
+          v.src = ish.parcha;
+          r.after(v);
+        }
+        v.play().then(() => b.classList.add("jonli")).catch(() => {});
+      });
+      b.addEventListener("pointerleave", () => {
+        b.classList.remove("jonli");
+        if (v) v.pause();
+      });
+    }
     return b;
   };
   const [birinchi, ...qolgan] = SAYT.ishlar;
@@ -135,6 +156,28 @@
   });
   for (const d of [panel, ekran]) {
     d.addEventListener("click", (e) => { if (e.target === d) d.close(); });
+  }
+
+  /* ---------- Bosh ekran showreel ---------- */
+  const reel = $("showreel");
+  if (harakatsiz && reel) { reel.removeAttribute("autoplay"); reel.pause(); }
+
+  /* ---------- Silliq paydo bo'lish ---------- */
+  const guruhlar = [".karta", ".xizmat-royxat li", ".bosqichlar li", ".men > *", ".aloqa-bosh", ".aloqa-yollari > div", ".bolim > h2", ".bolim-izoh", ".xizmat-bosh > *", ".jarayon h2"];
+  for (const g of guruhlar) {
+    document.querySelectorAll(g).forEach((n, i) => {
+      n.classList.add("kotar");
+      n.style.setProperty("--kech", `${Math.min(i, 4) * 0.08}s`);
+    });
+  }
+  document.querySelectorAll(".nega-qator li").forEach((n, i) => n.style.setProperty("--kech", `${i * 0.1}s`));
+  if ("IntersectionObserver" in window) {
+    const kuzat = new IntersectionObserver((yozuvlar) => {
+      for (const y of yozuvlar) if (y.isIntersecting) { y.target.classList.add("korindi"); kuzat.unobserve(y.target); }
+    }, { rootMargin: "0px 0px -8% 0px" });
+    document.querySelectorAll(".kotar").forEach((n) => kuzat.observe(n));
+  } else {
+    document.querySelectorAll(".kotar").forEach((n) => n.classList.add("korindi"));
   }
 
   /* ---------- Video chizig'i: 00:03 dan 00:30 gacha ---------- */

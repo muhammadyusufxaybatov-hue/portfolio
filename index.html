@@ -10,26 +10,27 @@
 <meta property="og:description" content="Reels montaji, syomka va SMM. Muhammad Yusuf Xaybatov, Toshkent.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://muhammadyusufxaybatov-hue.github.io/portfolio/">
-<meta property="og:image" content="https://muhammadyusufxaybatov-hue.github.io/portfolio/rasmlar/ulashish.jpg">
+<meta property="og:image" content="https://muhammadyusufxaybatov-hue.github.io/portfolio/rasmlar/ulashish.jpg?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23071013'/%3E%3Cpath d='M11 8.500v15a1 1 0 0 0 1.500.9l12-7.500a1 1 0 0 0 0-1.800l-12-7.500a1 1 0 0 0-1.500.9Z' fill='%23FFB561'/%3E%3C/svg%3E">
-<link rel="preload" as="image" href="rasmlar/hero.webp" fetchpriority="high">
+<link rel="preload" as="image" href="rasmlar/showreel.webp" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@500&family=Funnel+Sans:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="uslub.css?v=12">
+<link rel="stylesheet" href="uslub.css?v=13">
 </head>
 <body>
 <a class="otish" href="#ishlar">Asosiy qismga o‘tish</a>
 
 <header class="bosh" id="bosh">
-  <img class="bosh-kadr" src="rasmlar/hero.webp" alt="" width="1536" height="1024" fetchpriority="high">
+  <video class="bosh-kadr" id="showreel" autoplay muted loop playsinline preload="auto" poster="rasmlar/showreel.webp" aria-hidden="true"><source src="videolar/showreel.mp4" type="video/mp4"></video>
   <div class="menyu">
     <a class="ism" href="#bosh">Muhammad Yusuf</a>
     <nav class="havolalar" aria-label="Asosiy menyu">
       <a href="#ishlar">Ishlar</a>
+      <a href="#nega">Nega men</a>
       <a href="#xizmatlar">Xizmatlar</a>
       <a href="#jarayon">Jarayon</a>
       <a href="#men">Men haqimda</a>
@@ -40,9 +41,10 @@
   </div>
 
   <div class="bosh-matn">
+    <p class="belgi"><span class="nuqta" aria-hidden="true"></span>Video montaj · Syomka · SMM · Toshkent</p>
     <h1><span>Tomoshabinni</span> <span>3 soniyada</span> <span>ushlab qolaman</span></h1>
     <div class="taklif">
-      <p class="kirish">Reels montaji, syomka va SMM. G‘oyadan tayyor videogacha hammasini o‘zim qilaman.</p>
+      <p class="kirish">Biznesingiz uchun reklama, Reels va qisqa film. G‘oyadan tayyor videogacha hammasini o‘zim qilaman.</p>
       <div class="tugmalar">
         <a class="tugma" href="#aloqa" data-telegram>Telegramda yozish</a>
         <a class="tugma tugma-2" href="#ishlar">Ishlarni ko‘rish</a>
@@ -54,7 +56,21 @@
 <main>
   <section class="bolim" id="ishlar">
     <h2>Tanlangan ishlar</h2>
+    <p class="kirish sokin bolim-izoh">Bosing va ovozi bilan ko‘ring.</p>
     <div class="galereya" id="galereya"></div>
+  </section>
+
+  <section class="bolim nega" id="nega">
+    <h2>Nega aynan men?</h2>
+    <ol class="nega-qator">
+      <li class="kotar"><span class="raqam">01</span><h3>Birinchi 3 soniya</h3><p>Odamlar videoni 3 soniyada tashlab ketadi. Men har videoni shu 3 soniyani yutadigan qilib boshlayman.</p></li>
+      <li class="kotar"><span class="raqam">02</span><h3>Hammasi bir qo‘lda</h3><p>G‘oya, ssenariy, syomka, montaj va joylash. Bir nechta odamni qidirib yurmaysiz, bitta odam bilan gaplashasiz.</p></li>
+      <li class="kotar"><span class="raqam">03</span><h3>Kino sifati</h3><p>Sun’iy intellekt va kino montajini birlashtiraman. Natija qimmat filmdek ko‘rinadi, lekin tez va arzonroq tayyor bo‘ladi.</p></li>
+    </ol>
+    <div class="nega-chaqiriq kotar">
+      <p>G‘oyangiz bormi? Yozing, birga o‘ylab ko‘ramiz.</p>
+      <a class="tugma" href="#aloqa" data-telegram>Telegramda yozish</a>
+    </div>
   </section>
 
   <section class="bolim xizmatlar" id="xizmatlar">
@@ -127,6 +143,7 @@
   <form method="dialog"><button class="yopish" aria-label="Menyuni yopish"></button></form>
   <nav>
     <a href="#ishlar">Ishlar</a>
+    <a href="#nega">Nega men</a>
     <a href="#xizmatlar">Xizmatlar</a>
     <a href="#jarayon">Jarayon</a>
     <a href="#men">Men haqimda</a>
@@ -140,7 +157,7 @@
   <p class="ekran-matn"><strong id="ekran-nomi"></strong><span id="ekran-izoh"></span></p>
 </dialog>
 
-<script src="malumot.js?v=12"></script>
-<script src="sayt.js?v=12"></script>
+<script src="malumot.js?v=13"></script>
+<script src="sayt.js?v=13"></script>
 </body>
 </html>

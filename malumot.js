@@ -15,9 +15,10 @@ const SAYT = {
   // Ishlar. Birinchisi eng katta bo'lib chiqadi.
   // rasm:  "rasmlar" papkasidagi fayl
   // video: "videolar/1.mp4", YouTube havolasi yoki Instagram havolasi
+  // parcha: sichqoncha ustiga kelganda kartada jim o'ynaydigan qisqa video
   ishlar: [
-    { nomi: "Kachal Polvon qaytdi", izoh: "Ziyo Fest uchun qisqa film · ssenariy, rejissura, montaj", rasm: "rasmlar/kachal-polvon.webp", video: "videolar/kachal-polvon.mp4" },
-    { nomi: "Imzo Glass",           izoh: "Reklama Reels · 1 daqiqa",                                rasm: "rasmlar/imzo-glass.webp",   video: "videolar/imzo-glass.mp4" },
+    { nomi: "Kachal Polvon qaytdi", izoh: "Ziyo Fest uchun qisqa film · ssenariy, rejissura, montaj", rasm: "rasmlar/kachal-polvon.webp?v=2", video: "videolar/kachal-polvon.mp4", parcha: "videolar/parcha-kachal.mp4" },
+    { nomi: "Imzo Glass",           izoh: "Reklama Reels · 1 daqiqa",                                rasm: "rasmlar/imzo-glass.webp",   video: "videolar/imzo-glass.mp4",    parcha: "videolar/parcha-imzo.mp4" },
   ],
 
   // Ishlatmaydigan dasturingizni o'chiring.
