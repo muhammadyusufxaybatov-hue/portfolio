@@ -126,7 +126,7 @@ h1 span { display: block; }
 
 /* Men haqimda */
 .men { display: grid; grid-template-columns: 560fr 664fr; align-items: center; gap: clamp(40px, 6.1vw, 88px); padding-top: clamp(88px, 11vw, 160px); }
-.men > img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 16px; }
+.men > img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 16px; }
 .men .kirish { max-width: 560px; margin-top: 32px; }
 .dasturlar { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 40px; }
 .dasturlar li { padding: 11px 18px; border-radius: 12px; background: var(--sirt); font-size: 15px; font-weight: 500; line-height: 1.4; }
