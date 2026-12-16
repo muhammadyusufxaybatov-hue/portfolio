@@ -33,17 +33,24 @@
       n.src = video;
       n.poster = ish.rasm;
       n.controls = n.autoplay = n.playsInline = true;
+      // Tik video (Reels) bo'lsa, oyna videoga moslab torayadi
+      n.addEventListener("loadedmetadata", () => ekran.classList.toggle("tik", n.videoHeight > n.videoWidth));
     } else {
       n = el("img");
       n.src = ish.rasm;
       n.alt = ish.nomi;
     }
+    ekran.classList.remove("tik");
     joy.replaceChildren(n);
     $("ekran-nomi").textContent = ish.nomi;
     $("ekran-izoh").textContent = video ? ish.izoh : "Video tez orada qo‘yiladi";
     ekran.showModal();
   }
-  ekran.addEventListener("close", () => joy.replaceChildren());
+  ekran.addEventListener("close", () => {
+    if (ekran.open) return; // yopilgandan so'ng darrov boshqa ish ochilgan bo'lsa, tegmaymiz
+    joy.replaceChildren();
+    ekran.classList.remove("tik");
+  });
 
   /* ---------- Ishlar ---------- */
   const IJRO = '<svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5 2.300v15.400a1 1 0 0 0 1.500.9l12.600-7.700a1 1 0 0 0 0-1.800L6.500 1.400A1 1 0 0 0 5 2.300Z"/></svg>';

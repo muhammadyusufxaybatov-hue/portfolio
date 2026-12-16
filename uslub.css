@@ -204,6 +204,9 @@ dialog::backdrop { background: rgb(3 8 10 / .86); }
 .ekran-joy { position: relative; display: grid; place-items: center; background: #000; }
 .ekran-joy > * { display: block; width: 100%; max-height: 74vh; object-fit: contain; border: 0; }
 .ekran-joy iframe { aspect-ratio: 16 / 9; }
+.ekran.tik { width: min(92vw, 74vh * 9 / 16 + 2px); }
+.ekran.tik .ekran-matn { padding: 16px 18px 18px; }
+.ekran.tik .ekran-matn strong { font-size: 1.2rem; }
 .ekran-matn { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2px 24px; padding: 20px 24px 22px; }
 .ekran-matn strong { font: 500 1.375rem/1.3 var(--display); }
 .ekran-matn span { color: var(--sokin); }

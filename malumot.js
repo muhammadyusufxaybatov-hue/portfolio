@@ -16,11 +16,8 @@ const SAYT = {
   // rasm:  "rasmlar" papkasidagi fayl
   // video: "videolar/1.mp4", YouTube havolasi yoki Instagram havolasi
   ishlar: [
-    { nomi: "Taom reklamasi",          izoh: "Namuna kadr", rasm: "rasmlar/osh.webp",    video: "" },
-    { nomi: "Sport klubi uchun Reels", izoh: "Namuna kadr", rasm: "rasmlar/sport.webp",  video: "" },
-    { nomi: "Mahsulot videosi",        izoh: "Namuna kadr", rasm: "rasmlar/atir.webp",   video: "" },
-    { nomi: "Sayohat videosi",         izoh: "Namuna kadr", rasm: "rasmlar/shahar.webp", video: "" },
-    { nomi: "Kafe uchun Reels",        izoh: "Namuna kadr", rasm: "rasmlar/kofe.webp",   video: "" },
+    { nomi: "Kachal Polvon qaytdi", izoh: "Ziyo Fest uchun qisqa film · ssenariy, rejissura, montaj", rasm: "rasmlar/kachal-polvon.webp", video: "videolar/kachal-polvon.mp4" },
+    { nomi: "Imzo Glass",           izoh: "Reklama Reels · 1 daqiqa",                                rasm: "rasmlar/imzo-glass.webp",   video: "videolar/imzo-glass.mp4" },
   ],
 
   // Ishlatmaydigan dasturingizni o'chiring.
