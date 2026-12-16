@@ -86,12 +86,15 @@
   const tel = (SAYT.telefon || "").trim(), email = (SAYT.email || "").trim();
   const tgHavola = `https://t.me/${encodeURIComponent(tg)}`;
 
+  // Hech biri to'ldirilmagan bo'lsa namuna ko'rinadi; aks holda bo'sh qatorlar yashiriladi
+  const birortasiBor = Boolean(tg || ig || tel || email);
   for (const [nom, qiymat, namuna, havola] of [
     ["Telegram", tg && `@${tg}`, "@username", tgHavola],
     ["Instagram", ig && `@${ig}`, "@username", `https://www.instagram.com/${encodeURIComponent(ig)}/`],
     ["Telefon", tel, "+998 00 000 00 00", `tel:${tel.replace(/[^\d+]/g, "")}`],
     ["Email", email, "pochta@manzil.uz", `mailto:${email}`],
   ]) {
+    if (!qiymat && birortasiBor) continue;
     const d = el("div"), dd = el("dd");
     if (qiymat) {
       const a = el("a", "", qiymat);
@@ -111,6 +114,10 @@
       a.rel = "noopener";
     }
   }
+  const tezTg = $("tezkor-tg"), tezIg = $("tezkor-ig");
+  if (tg) { tezTg.href = tgHavola; tezTg.hidden = false; }
+  if (ig) { tezIg.href = `https://www.instagram.com/${encodeURIComponent(ig)}/`; tezIg.hidden = false; }
+
   $("yil").textContent = new Date().getFullYear();
 
   /* ---------- Telefon menyusi ---------- */

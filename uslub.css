@@ -181,6 +181,16 @@ h1 span { display: block; }
 #surgich::-webkit-slider-thumb { -webkit-appearance: none; width: 14px; height: 14px; margin-top: -6px; border: 0; border-radius: 50%; background: var(--chiroq); }
 #surgich::-moz-range-thumb { width: 14px; height: 14px; border: 0; border-radius: 50%; background: var(--chiroq); }
 
+/* Doim ko'rinadigan aloqa tugmalari */
+.tezkor { position: fixed; z-index: 11; right: max(var(--chet), (100vw - 1440px) / 2 + 64px); bottom: calc(72px + env(safe-area-inset-bottom)); display: flex; flex-direction: column; gap: 10px; }
+.tezkor a { display: grid; place-items: center; width: 52px; height: 52px; border-radius: 50%; background: rgb(15 27 31 / .78); color: var(--matn); backdrop-filter: blur(10px); box-shadow: 0 0 0 1px rgb(243 239 231 / .14), 0 8px 24px rgb(0 0 0 / .35); transition: background-color .2s, color .2s, transform .2s; }
+.tezkor a:first-child { background: var(--chiroq); color: var(--chiroq-ustida); box-shadow: 0 8px 24px rgb(0 0 0 / .35); }
+.tezkor a:hover { transform: translateY(-2px); }
+.tezkor a:last-child:hover { background: rgb(243 239 231 / .2); }
+.tezkor a:first-child:hover { background: #ffc887; }
+.tezkor a[hidden] { display: none; }
+.huquq { padding-right: 68px; }
+
 /* Oynalar */
 dialog { border: 0; padding: 0; color: var(--matn); background: var(--tun); max-width: none; max-height: none; }
 dialog::backdrop { background: rgb(3 8 10 / .86); }
