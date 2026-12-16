@@ -9,8 +9,8 @@ const SAYT = {
   // Aloqa. Bo'sh qoldirilsa, saytda namuna ko'rinadi va bosilmaydi.
   telegram:  "Muhammad4264",   // masalan: "muhammadyusuf"  (@ belgisisiz)
   instagram: "chef_muhammmad_",   // masalan: "muhammadyusuf"  (@ belgisisiz)
-  telefon:   "",   // masalan: "+998 90 123 45 67"
-  email:     "",
+  telefon:   "+998 93 536 42 64",   // masalan: "+998 90 123 45 67"
+  email:     "muhammadyusufxaybatov@gmail.com",
 
   // Ishlar. Birinchisi eng katta bo'lib chiqadi.
   // rasm:  "rasmlar" papkasidagi fayl
