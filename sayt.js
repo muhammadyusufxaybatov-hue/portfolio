@@ -199,14 +199,13 @@
   if (harakatsiz && reel) { reel.removeAttribute("autoplay"); reel.pause(); }
 
   /* ---------- Silliq paydo bo'lish ---------- */
-  const guruhlar = [".karta", ".xizmat-royxat li", ".bosqichlar li", ".men > *", ".aloqa-bosh", ".aloqa-yollari > div", ".bolim > h2", ".bolim-izoh", ".xizmat-bosh > *", ".jarayon h2"];
+  const guruhlar = [".karta", ".nega-qator li", ".xizmat-belgilar", ".nega-chaqiriq", ".men > *", ".aloqa-bosh", ".aloqa-yollari > div", ".bolim > h2", ".bolim-izoh"];
   for (const g of guruhlar) {
     document.querySelectorAll(g).forEach((n, i) => {
       n.classList.add("kotar");
       n.style.setProperty("--kech", `${Math.min(i, 4) * 0.08}s`);
     });
   }
-  document.querySelectorAll(".nega-qator li").forEach((n, i) => n.style.setProperty("--kech", `${i * 0.1}s`));
   if ("IntersectionObserver" in window) {
     const kuzat = new IntersectionObserver((yozuvlar) => {
       for (const y of yozuvlar) if (y.isIntersecting) { y.target.classList.add("korindi"); kuzat.unobserve(y.target); }
@@ -216,38 +215,4 @@
     document.querySelectorAll(".kotar").forEach((n) => n.classList.add("korindi"));
   }
 
-  /* ---------- Video chizig'i: 00:03 dan 00:30 gacha ---------- */
-  const surgich = $("surgich"), vaqt = $("vaqt"), bosqich = document.querySelector(".bosqichlar");
-  const BOSH = 3, OXIR = 30;
-  const balandlik = () => Math.max(1, document.documentElement.scrollHeight - innerHeight);
-
-  function chizish() {
-    const p = Math.min(1, Math.max(0, scrollY / balandlik()));
-    const s = BOSH + p * (OXIR - BOSH);
-    const matn = `00:${String(Math.round(s)).padStart(2, "0")}`;
-    surgich.value = (s / OXIR) * 1000;
-    surgich.style.setProperty("--p", `${(s / OXIR) * 100}%`);
-    surgich.setAttribute("aria-valuetext", matn);
-    vaqt.textContent = matn;
-
-    const r = bosqich.getBoundingClientRect();
-    const u = (innerHeight * 0.82 - r.top) / (innerHeight * 0.45);
-    bosqich.style.setProperty("--ulush", Math.min(1, Math.max(0, u)));
-  }
-  let navbat = false;
-  const sorov = () => {
-    if (navbat) return;
-    navbat = true;
-    requestAnimationFrame(() => { navbat = false; chizish(); });
-  };
-  addEventListener("scroll", sorov, { passive: true });
-  addEventListener("resize", sorov);
-  addEventListener("load", chizish);
-  surgich.addEventListener("input", () => {
-    const s = (surgich.value / 1000) * OXIR;
-    const p = Math.max(0, (s - BOSH) / (OXIR - BOSH));
-    scrollTo({ top: p * balandlik(), behavior: "instant" });
-    sorov();
-  });
-  chizish();
 })();
