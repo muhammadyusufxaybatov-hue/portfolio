@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Muhammad Yusuf: Reels montaji, syomka va SMM, Toshkent</title>
-<meta name="description" content="Reels montaji, syomka va SMM. G‘oyadan tayyor videogacha. Toshkent.">
+<title>Muhammad Yusuf: AI kino-reklama, Reels va SMM, Toshkent</title>
+<meta name="description" content="AI kino-reklama, Reels va SMM. Biznesingiz uchun kino darajasidagi video. Paketlar 300$ dan. Toshkent.">
 <meta name="theme-color" content="#071013">
 <meta property="og:title" content="Tomoshabinni 3 soniyada ushlab qolaman">
-<meta property="og:description" content="Reels montaji, syomka va SMM. Muhammad Yusuf Xaybatov, Toshkent.">
+<meta property="og:description" content="AI kino-reklama, Reels va SMM. Muhammad Yusuf Xaybatov, Toshkent.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://muhammadstudio.uz/">
 <meta property="og:image" content="https://muhammadstudio.uz/rasmlar/ulashish.jpg?v=2">
@@ -19,33 +19,37 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@500&family=Funnel+Sans:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="uslub.css?v=15">
+<link rel="stylesheet" href="uslub.css?v=16">
 </head>
 <body>
-<a class="otish" href="#ishlar">Asosiy qismga o‘tish</a>
+<a class="otish" href="#ishlar" data-t="otish">Asosiy qismga o‘tish</a>
 
 <header class="bosh" id="bosh">
   <video class="bosh-kadr" id="showreel" autoplay muted loop playsinline preload="auto" poster="rasmlar/showreel.webp" aria-hidden="true"><source src="videolar/showreel.mp4" type="video/mp4"></video>
   <div class="menyu">
     <a class="ism" href="#bosh">Muhammad Yusuf</a>
     <nav class="havolalar" aria-label="Asosiy menyu">
-      <a href="#ishlar">Ishlar</a>
-      <a href="#xizmatlar">Nima qilaman</a>
-      <a href="#men">Men haqimda</a>
-      <a href="#aloqa">Aloqa</a>
+      <a href="#ishlar" data-t="m1">Ishlar</a>
+      <a href="#xizmatlar" data-t="m2">Nima qilaman</a>
+      <a href="#narxlar" data-t="m5">Narxlar</a>
+      <a href="#men" data-t="m3">Men haqimda</a>
+      <a href="#aloqa" data-t="m4">Aloqa</a>
     </nav>
-    <a class="tugma tugma-2 menyu-aloqa" href="#aloqa">Bog‘lanish</a>
-    <button class="menyu-och" type="button" aria-label="Menyuni ochish" aria-haspopup="dialog"><span></span><span></span></button>
+    <div class="menyu-ong">
+      <button class="til" type="button" id="til" aria-label="English version">EN</button>
+      <a class="tugma tugma-2 menyu-aloqa" href="#aloqa" data-t="boglan">Bog‘lanish</a>
+      <button class="menyu-och" type="button" aria-label="Menyuni ochish" aria-haspopup="dialog"><span></span><span></span></button>
+    </div>
   </div>
 
   <div class="bosh-matn">
-    <p class="belgi"><span class="nuqta" aria-hidden="true"></span>Video montaj · Syomka · SMM · Toshkent</p>
-    <h1><span>Tomoshabinni</span> <span>3 soniyada</span> <span>ushlab qolaman</span></h1>
+    <p class="belgi"><span class="nuqta" aria-hidden="true"></span><span data-t="belgi">AI kino-reklama · Reels · SMM · Toshkent</span></p>
+    <h1><span data-t="h1a">Tomoshabinni</span> <span data-t="h1b">3 soniyada</span> <span data-t="h1c">ushlab qolaman</span></h1>
     <div class="taklif">
-      <p class="kirish">Biznesingiz uchun reklama, Reels va qisqa film. G‘oyadan tayyor videogacha hammasini o‘zim qilaman.</p>
+      <p class="kirish" data-t="kirish">Biznesingiz uchun kino darajasidagi reklama va Reels. Sun’iy intellekt yordamida tez tayyorlayman, natija qimmat filmdek ko‘rinadi.</p>
       <div class="tugmalar">
-        <a class="tugma" href="#aloqa" data-telegram>Telegramda yozish</a>
-        <a class="tugma tugma-2" href="#ishlar">Ishlarni ko‘rish</a>
+        <a class="tugma" href="#aloqa" data-telegram data-t="tgyoz">Telegramda yozish</a>
+        <a class="tugma tugma-2" href="#narxlar" data-t="narxkor">Narxlarni ko‘rish</a>
       </div>
     </div>
   </div>
@@ -53,35 +57,42 @@
 
 <main>
   <section class="bolim" id="ishlar">
-    <h2>Tanlangan ishlar</h2>
-    <p class="kirish sokin bolim-izoh">Bosing va ovozi bilan ko‘ring.</p>
+    <h2 data-t="ishh">Tanlangan ishlar</h2>
+    <p class="kirish sokin bolim-izoh" data-t="ishiz">Bosing va ovozi bilan ko‘ring.</p>
     <div class="galereya" id="galereya"></div>
   </section>
 
   <section class="bolim nega" id="xizmatlar">
-    <h2>Nima qilaman</h2>
+    <h2 data-t="nimah">Nima qilaman</h2>
     <ul class="xizmat-belgilar" aria-label="Xizmatlar">
-      <li>Reels montaji</li><li>Syomka</li><li>SMM yuritish</li><li>Kontent g‘oyasi</li>
+      <li>AI kino-reklama</li><li data-t="x1">Reels montaji</li><li data-t="x2">Syomka</li><li data-t="x3">SMM yuritish</li><li data-t="x4">Kontent g‘oyasi</li>
     </ul>
     <ol class="nega-qator">
-      <li><span class="raqam">01</span><h3>Birinchi 3 soniya</h3><p>Odamlar videoni 3 soniyada tashlab ketadi. Men har videoni shu 3 soniyani yutadigan qilib boshlayman.</p></li>
-      <li><span class="raqam">02</span><h3>Hammasi bir qo‘lda</h3><p>G‘oya, ssenariy, syomka, montaj va joylash. Bir nechta odamni qidirib yurmaysiz, bitta odam bilan gaplashasiz.</p></li>
-      <li><span class="raqam">03</span><h3>Kino sifati</h3><p>Sun’iy intellekt va kino montajini birlashtiraman. Natija qimmat filmdek ko‘rinadi, lekin tez tayyor bo‘ladi.</p></li>
+      <li><span class="raqam">01</span><h3 data-t="n1h">Birinchi 3 soniya</h3><p data-t="n1p">Odamlar videoni 3 soniyada tashlab ketadi. Men har videoni shu 3 soniyani yutadigan qilib boshlayman.</p></li>
+      <li><span class="raqam">02</span><h3 data-t="n2h">Hammasi bir qo‘lda</h3><p data-t="n2p">G‘oya, ssenariy, syomka, montaj va joylash. Bir nechta odamni qidirib yurmaysiz, bitta odam bilan gaplashasiz.</p></li>
+      <li><span class="raqam">03</span><h3 data-t="n3h">Kino sifati</h3><p data-t="n3p">Sun’iy intellekt va kino montajini birlashtiraman. Natija qimmat filmdek ko‘rinadi, lekin tez tayyor bo‘ladi.</p></li>
     </ol>
     <div class="nega-chaqiriq">
       <div>
-        <p>G‘oyangiz bormi? Yozing, birga o‘ylab ko‘ramiz.</p>
-        <ol class="yol" aria-label="Ish qanday boradi"><li>Suhbat</li><li>Ssenariy</li><li>Syomka</li><li>Tayyor video</li></ol>
+        <p data-t="goya">G‘oyangiz bormi? Yozing, birga o‘ylab ko‘ramiz.</p>
+        <ol class="yol" aria-label="Ish qanday boradi"><li data-t="y1">Suhbat</li><li data-t="y2">Ssenariy</li><li data-t="y3">Syomka</li><li data-t="y4">Tayyor video</li></ol>
       </div>
-      <a class="tugma" href="#aloqa" data-telegram>Telegramda yozish</a>
+      <a class="tugma" href="#aloqa" data-telegram data-t="tgyoz">Telegramda yozish</a>
     </div>
+  </section>
+
+  <section class="bolim paketlar" id="narxlar">
+    <h2 data-t="narh">Paketlar va narxlar</h2>
+    <p class="kirish sokin bolim-izoh" data-t="nariz">Narx oldindan aniq. Biznesingizga mos paketni tanlang.</p>
+    <div class="paket-qator" id="paket-qator"></div>
+    <p class="paket-past sokin"><span data-t="boshqa">Boshqa narsa kerakmi? Yozing, loyihangizga alohida narx aytaman.</span> <a href="#aloqa" data-telegram data-t="yozish">Yozish →</a></p>
   </section>
 
   <section class="bolim men" id="men">
     <img src="rasmlar/men.webp?v=4" alt="Muhammad Yusuf Xaybatov" width="1020" height="1360" loading="lazy">
     <div>
       <h2>Muhammad Yusuf Xaybatov</h2>
-      <p class="kirish sokin">Toshkentda yashayman. Reels montaji, syomka va SMM bilan shug‘ullanaman. Har bir videoni bitta savoldan boshlayman: odam nega to‘xtab ko‘rsin?</p>
+      <p class="kirish sokin" data-t="men">Toshkentda yashayman. AI kino-reklama, Reels va SMM bilan shug‘ullanaman. Ziyo Fest uchun «Kachal Polvon qaytdi» qisqa filmini va Imzo Glass reklamasini yaratganman. Har bir videoni bitta savoldan boshlayman: odam nega to‘xtab ko‘rsin?</p>
       <ul class="dasturlar" id="dasturlar" aria-label="Ishlaydigan dasturlarim"></ul>
     </div>
   </section>
@@ -94,23 +105,23 @@
 
 <footer class="aloqa" id="aloqa">
   <div class="aloqa-bosh">
-    <h2 class="ulkan">Videongizni boshlaymiz</h2>
+    <h2 class="ulkan" data-t="aloh">Videongizni boshlaymiz</h2>
     <form class="murojaat" id="murojaat" novalidate>
-      <h3>Murojaat qoldiring</h3>
-      <p class="sokin">Ism va familiyangizni yozing. Telegram ochiladi va xabaringiz tayyor turadi, faqat yuborishni bosasiz.</p>
+      <h3 data-t="fh">Murojaat qoldiring</h3>
+      <p class="sokin" data-t="fp">Ism va familiyangizni yozing. Telegram ochiladi va xabaringiz tayyor turadi, faqat yuborishni bosasiz.</p>
       <div class="maydonlar">
-        <label><span>Ism <b aria-hidden="true">*</b></span><input name="ism" autocomplete="given-name" required placeholder="Masalan: Aziz"></label>
-        <label><span>Familiya <b aria-hidden="true">*</b></span><input name="familiya" autocomplete="family-name" required placeholder="Masalan: Karimov"></label>
-        <label class="keng"><span>Telefon <i class="sokin">(ixtiyoriy)</i></span><input name="telefon" type="tel" autocomplete="tel" inputmode="tel" placeholder="+998 __ ___ __ __"></label>
-        <label class="keng"><span>Qanday video kerak? <i class="sokin">(ixtiyoriy)</i></span><textarea name="xabar" rows="3" placeholder="Masalan: kafemiz uchun 3 ta Reels"></textarea></label>
+        <label><span><span data-t="fism">Ism</span> <b aria-hidden="true">*</b></span><input name="ism" autocomplete="given-name" required placeholder="Masalan: Aziz" data-tp="fismp"></label>
+        <label><span><span data-t="ffam">Familiya</span> <b aria-hidden="true">*</b></span><input name="familiya" autocomplete="family-name" required placeholder="Masalan: Karimov" data-tp="ffamp"></label>
+        <label class="keng"><span><span data-t="ftel">Telefon</span> <i class="sokin" data-t="ixt">(ixtiyoriy)</i></span><input name="telefon" type="tel" autocomplete="tel" inputmode="tel" placeholder="+998 __ ___ __ __"></label>
+        <label class="keng"><span><span data-t="fvid">Qanday video kerak?</span> <i class="sokin" data-t="ixt">(ixtiyoriy)</i></span><textarea name="xabar" rows="3" placeholder="Masalan: kafemiz uchun 3 ta Reels" data-tp="fvidp"></textarea></label>
       </div>
       <p class="xato" id="murojaat-xato" role="alert" hidden></p>
-      <button class="tugma" type="submit">Telegramda yuborish</button>
+      <button class="tugma" type="submit" data-t="fyub">Telegramda yuborish</button>
     </form>
   </div>
   <div class="aloqa-past">
     <dl class="aloqa-yollari" id="aloqa-yollari"></dl>
-    <p class="huquq"><span>© <span id="yil">2026</span> Muhammad Yusuf Xaybatov</span><span>Toshkent</span></p>
+    <p class="huquq"><span>© <span id="yil">2026</span> Muhammad Yusuf Xaybatov</span><span data-t="shahar">Toshkent</span></p>
   </div>
 </footer>
 
@@ -122,10 +133,11 @@
 <dialog class="panel" id="panel" aria-label="Menyu">
   <form method="dialog"><button class="yopish" aria-label="Menyuni yopish"></button></form>
   <nav>
-    <a href="#ishlar">Ishlar</a>
-    <a href="#xizmatlar">Nima qilaman</a>
-    <a href="#men">Men haqimda</a>
-    <a href="#aloqa">Aloqa</a>
+    <a href="#ishlar" data-t="m1">Ishlar</a>
+    <a href="#xizmatlar" data-t="m2">Nima qilaman</a>
+    <a href="#narxlar" data-t="m5">Narxlar</a>
+    <a href="#men" data-t="m3">Men haqimda</a>
+    <a href="#aloqa" data-t="m4">Aloqa</a>
   </nav>
 </dialog>
 
@@ -135,7 +147,7 @@
   <p class="ekran-matn"><strong id="ekran-nomi"></strong><span id="ekran-izoh"></span></p>
 </dialog>
 
-<script src="malumot.js?v=15"></script>
-<script src="sayt.js?v=15"></script>
+<script src="malumot.js?v=16"></script>
+<script src="sayt.js?v=16"></script>
 </body>
 </html>

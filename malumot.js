@@ -17,8 +17,33 @@ const SAYT = {
   // video: "videolar/1.mp4", YouTube havolasi yoki Instagram havolasi
   // parcha: sichqoncha ustiga kelganda kartada jim o'ynaydigan qisqa video
   ishlar: [
-    { nomi: "Kachal Polvon qaytdi", izoh: "Ziyo Fest uchun qisqa film · ssenariy, rejissura, montaj", rasm: "rasmlar/kachal-polvon.webp?v=2", video: "videolar/kachal-polvon.mp4", parcha: "videolar/parcha-kachal.mp4" },
-    { nomi: "Imzo Glass",           izoh: "Reklama Reels · 1 daqiqa",                                rasm: "rasmlar/imzo-glass.webp",   video: "videolar/imzo-glass.mp4",    parcha: "videolar/parcha-imzo.mp4" },
+    { nomi: "Kachal Polvon qaytdi", izoh: "Ziyo Fest uchun qisqa film · ssenariy, rejissura, montaj", rasm: "rasmlar/kachal-polvon.webp?v=2", video: "videolar/kachal-polvon.mp4", parcha: "videolar/parcha-kachal.mp4",
+      en: { nomi: "Kachal Polvon Returns", izoh: "Short film for Ziyo Fest · script, directing, editing" } },
+    { nomi: "Imzo Glass",           izoh: "Reklama Reels · 1 daqiqa",                                rasm: "rasmlar/imzo-glass.webp",   video: "videolar/imzo-glass.mp4",    parcha: "videolar/parcha-imzo.mp4",
+      en: { nomi: "Imzo Glass", izoh: "Ad Reels · 1 minute" } },
+  ],
+
+  // Paketlar va narxlar. Narxni o'zgartirish uchun "narx" ni almashtiring.
+  // tavsiya: true bo'lgan paket ajratib ko'rsatiladi. en: inglizcha versiya uchun.
+  paketlar: [
+    {
+      nomi: "Start", narx: "300$", davr: "oyiga",
+      izoh: "Endi boshlayotgan biznes uchun",
+      bandlar: ["4 ta Reels: montaj va subtitr", "Musiqa va ovoz", "Instagram va TikTok uchun tayyor fayl"],
+      en: { narx: "$300", davr: "month", izoh: "For businesses just getting started", bandlar: ["4 Reels: editing and subtitles", "Music and sound", "Ready files for Instagram and TikTok"] },
+    },
+    {
+      nomi: "Biznes", narx: "800$", davr: "oyiga", tavsiya: true,
+      izoh: "Sahifasi har hafta yangilanib turishi kerak bo'lganlar uchun",
+      bandlar: ["10 ta Reels", "Kontent-reja va ssenariy", "Post matni va joylash", "Oyiga 1 marta syomka"],
+      en: { nomi: "Business", narx: "$800", davr: "month", izoh: "For brands that need fresh content every week", bandlar: ["10 Reels", "Content plan and scripts", "Captions and posting", "1 filming day per month"] },
+    },
+    {
+      nomi: "Premium", narx: "1500$ dan", davr: "bir loyiha",
+      izoh: "Brendingizni eslab qoladigan kino-reklama",
+      bandlar: ["AI kino-reklama, 30–90 soniya", "Ssenariy, rejissura va montaj", "Musiqa va ovoz dizayni", "3 format: 16:9, 9:16, 1:1"],
+      en: { narx: "from $1,500", davr: "project", izoh: "A cinematic ad people remember", bandlar: ["AI cinematic ad, 30–90 seconds", "Script, directing and editing", "Music and sound design", "3 formats: 16:9, 9:16, 1:1"] },
+    },
   ],
 
   // Ishlatmaydigan dasturingizni o'chiring.
