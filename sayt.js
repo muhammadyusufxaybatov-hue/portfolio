@@ -197,6 +197,7 @@
   const toza = (s) => (s || "").trim().replace(/^@/, "");
   const tg = toza(SAYT.telegram), ig = toza(SAYT.instagram);
   const tel = (SAYT.telefon || "").trim(), email = (SAYT.email || "").trim();
+  const yt = (SAYT.youtube || "").trim(), fb = (SAYT.facebook || "").trim();
   const tgHavola = `https://t.me/${encodeURIComponent(tg)}`;
 
   function qurAloqa() {
@@ -206,6 +207,8 @@
     for (const [nom, qiymat, namuna, havola] of [
       ["Telegram", tg && `@${tg}`, "@username", "#murojaat"],
       ["Instagram", ig && `@${ig}`, "@username", `https://www.instagram.com/${encodeURIComponent(ig)}/`],
+      ["YouTube", yt && "@MuhammadyusufXaybatov", "", yt],
+      ["Facebook", fb && "Muhammadyusuf Xaybatov", "", fb],
       [t("telL"), tel, "+998 00 000 00 00", `tel:${tel.replace(/[^\d+]/g, "")}`],
       ["Email", email, "pochta@manzil.uz", `mailto:${email}`],
     ]) {

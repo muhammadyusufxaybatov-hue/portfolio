@@ -8,7 +8,9 @@ const SAYT = {
 
   // Aloqa. Bo'sh qoldirilsa, saytda namuna ko'rinadi va bosilmaydi.
   telegram:  "Muhammad4264",   // masalan: "muhammadyusuf"  (@ belgisisiz)
-  instagram: "chef_muhammmad_",   // masalan: "muhammadyusuf"  (@ belgisisiz)
+  instagram: "muhammad_4264_",   // masalan: "muhammadyusuf"  (@ belgisisiz)
+  youtube:   "https://www.youtube.com/@MuhammadyusufXaybatov",          // to'liq havola
+  facebook:  "https://www.facebook.com/profile.php?id=61597250071069",  // to'liq havola
   telefon:   "+998 93 536 42 64",   // masalan: "+998 90 123 45 67"
   email:     "muhammadyusufxaybatov@gmail.com",
 
