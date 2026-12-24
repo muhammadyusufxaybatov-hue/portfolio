@@ -23,7 +23,7 @@ const SAYT = {
       en: { nomi: "Kachal Polvon Returns", izoh: "Short film for Ziyo Fest · script, directing, editing" } },
     { nomi: "Imzo Glass",           izoh: "Reklama Reels · 1 daqiqa",                                rasm: "rasmlar/imzo-glass.webp",   video: "videolar/imzo-glass.mp4",    parcha: "videolar/parcha-imzo.mp4",
       en: { nomi: "Imzo Glass", izoh: "Ad Reels · 1 minute" } },
-    { nomi: "Keyin", izoh: "Qisqa AI kino · 1 daqiqa", rasm: "rasmlar/keyin.webp", video: "videolar/keyin.mp4", parcha: "videolar/parcha-keyin.mp4",
+    { nomi: "Keyin", izoh: "Qisqa AI kino · 1 daqiqa", rasm: "rasmlar/keyin.webp", video: "videolar/keyin.mp4?v=2", parcha: "videolar/parcha-keyin.mp4",
       en: { nomi: "Later", izoh: "AI short film · 1 minute" } },
   ],
 
