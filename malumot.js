@@ -25,6 +25,8 @@ const SAYT = {
       en: { nomi: "Imzo Glass", izoh: "Ad Reels · 1 minute" } },
     { nomi: "Keyin", izoh: "Qisqa AI kino · 1 daqiqa", rasm: "rasmlar/keyin.webp", video: "videolar/keyin.mp4?v=2", parcha: "videolar/parcha-keyin.mp4",
       en: { nomi: "Later", izoh: "AI short film · 1 minute" } },
+    { nomi: "Palov", izoh: "AI reklama namunasi · 13 soniya", rasm: "rasmlar/palov.webp", video: "videolar/palov.mp4", parcha: "videolar/parcha-palov.mp4",
+      en: { nomi: "Plov", izoh: "Sample AI ad · 13 seconds" } },
   ],
 
   // Paketlar va narxlar. Narxni o'zgartirish uchun "narx" ni almashtiring.
