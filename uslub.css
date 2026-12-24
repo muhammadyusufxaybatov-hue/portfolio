@@ -85,7 +85,7 @@ h1 span { display: block; }
 .tugmalar { display: flex; gap: 12px; }
 
 /* Ishlar */
-.galereya { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.galereya { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
 .galereya-qator { display: contents; }
 .karta {
   position: relative; overflow: hidden; display: block; width: 100%;
@@ -96,7 +96,7 @@ h1 span { display: block; }
 .karta img { width: 100%; height: 100%; object-fit: cover; transition: transform .7s cubic-bezier(.2, .6, .2, 1); }
 .karta:hover img { transform: scale(1.04); }
 .karta::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgb(7 16 19 / 0) 50%, rgb(7 16 19 / .88)); }
-.galereya > .karta, .galereya-qator > .karta:first-child { height: clamp(420px, 41.7vw, 600px); }
+.galereya > .karta, .galereya-qator > .karta { height: clamp(420px, 41.7vw, 600px); }
 .galereya > .karta { grid-column: span 2; }
 .karta-matn { position: absolute; z-index: 1; left: 28px; right: 24px; bottom: 24px; display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; }
 .karta-matn b { display: block; font: 500 1.75rem/1.2 var(--display); letter-spacing: -.01em; }
