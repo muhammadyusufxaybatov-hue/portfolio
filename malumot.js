@@ -27,6 +27,8 @@ const SAYT = {
       en: { nomi: "Later", izoh: "AI short film · 1 minute" } },
     { nomi: "Palov", izoh: "AI reklama namunasi · 13 soniya", rasm: "rasmlar/palov.webp", video: "videolar/palov.mp4?v=2", parcha: "videolar/parcha-palov.mp4",
       en: { nomi: "Plov", izoh: "Sample AI ad · 13 seconds" } },
+    { nomi: "Finjondagi bo'ron", izoh: "AI reklama namunasi · 12 soniya", rasm: "rasmlar/reklama-qahva.webp", video: "videolar/reklama-qahva.mp4", parcha: "videolar/parcha-reklama-qahva.mp4",
+      en: { nomi: "Storm in a Cup", izoh: "Sample AI ad · 12 seconds" } },
   ],
 
   // Paketlar va narxlar. Narxni o'zgartirish uchun "narx" ni almashtiring.
