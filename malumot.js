@@ -41,22 +41,22 @@ const SAYT = {
   // tavsiya: true bo'lgan paket ajratib ko'rsatiladi. en: inglizcha versiya uchun.
   paketlar: [
     {
-      nomi: "Start", narx: "300$", davr: "oyiga",
-      izoh: "Endi boshlayotgan biznes uchun",
-      bandlar: ["4 ta Reels: montaj va subtitr", "Musiqa va ovoz", "Instagram va TikTok uchun tayyor fayl"],
-      en: { narx: "$300", davr: "month", izoh: "For businesses just getting started", bandlar: ["4 Reels: editing and subtitles", "Music and sound", "Ready files for Instagram and TikTok"] },
+      nomi: "Start", narx: "300 ming so'mdan", davr: "1 ta video",
+      izoh: "Bitta mahsulot yoki xizmat uchun",
+      bandlar: ["15 soniyalik AI-reklama", "Ssenariy, ovoz va montaj", "1 marta tuzatish"],
+      en: { narx: "from 300,000 UZS", davr: "1 video", izoh: "For one product or service", bandlar: ["15-second AI ad", "Script, sound and editing", "1 round of edits"] },
     },
     {
-      nomi: "Biznes", narx: "800$", davr: "oyiga", tavsiya: true,
-      izoh: "Sahifasi har hafta yangilanib turishi kerak bo'lganlar uchun",
-      bandlar: ["10 ta Reels", "Kontent-reja va ssenariy", "Post matni va joylash", "Oyiga 1 marta syomka"],
-      en: { nomi: "Business", narx: "$800", davr: "month", izoh: "For brands that need fresh content every week", bandlar: ["10 Reels", "Content plan and scripts", "Captions and posting", "1 filming day per month"] },
+      nomi: "Biznes", narx: "600 ming so'mdan", davr: "2 ta video", tavsiya: true,
+      izoh: "Mijoz jalb qilishni boshlagan biznes uchun",
+      bandlar: ["2 ta AI-reklama yoki Reels", "Har biriga muqova va post matni", "2 martadan tuzatish"],
+      en: { nomi: "Business", narx: "from 600,000 UZS", davr: "2 videos", izoh: "For businesses starting to attract clients", bandlar: ["2 AI ads or Reels", "Cover and caption for each", "2 rounds of edits each"] },
     },
     {
-      nomi: "Premium", narx: "1500$ dan", davr: "bir loyiha",
-      izoh: "Brendingizni eslab qoladigan kino-reklama",
-      bandlar: ["AI kino-reklama, 30–90 soniya", "Ssenariy, rejissura va montaj", "Musiqa va ovoz dizayni", "3 format: 16:9, 9:16, 1:1"],
-      en: { narx: "from $1,500", davr: "project", izoh: "A cinematic ad people remember", bandlar: ["AI cinematic ad, 30–90 seconds", "Script, directing and editing", "Music and sound design", "3 formats: 16:9, 9:16, 1:1"] },
+      nomi: "Premium", narx: "900 ming so'mdan", davr: "4 ta video",
+      izoh: "Sahifasi bir oy yangilanib turishi kerak bo'lganlar uchun",
+      bandlar: ["4 ta AI-reklama yoki Reels", "Muqova va post matnlari", "1 oylik joylash rejasi", "2 martadan tuzatish"],
+      en: { narx: "from 900,000 UZS", davr: "4 videos", izoh: "For pages that need a month of fresh content", bandlar: ["4 AI ads or Reels", "Covers and captions", "1-month posting plan", "2 rounds of edits each"] },
     },
   ],
 

@@ -25,7 +25,7 @@
     n3h: "Cinema quality", n3p: "I combine AI with film editing. It looks like an expensive production, but it's ready fast.",
     goya: "Have an idea? Message me and let's think it through.",
     y1: "Call", y2: "Script", y3: "Filming", y4: "Final video",
-    narh: "Packages & pricing", nariz: "Clear price up front. Pick the package that fits your business.",
+    narh: "Packages & pricing", nariz: "The exact price depends on the job and is agreed before we start.",
     boshqa: "Need something else? Message me for a custom quote.", yozish: "Message →",
     men: "I live in Tashkent, Uzbekistan. I make AI cinematic ads, Reels and run social media. I created the short film “Kachal Polvon Returns” for Ziyo Fest and an ad for Imzo Glass. Every video starts with one question: why would anyone stop scrolling?",
     aloh: "Let’s start your video",
