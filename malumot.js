@@ -39,6 +39,8 @@ const SAYT = {
       en: { nomi: "Crinkle!", izoh: "AI family cartoon · 23 seconds" } },
     { nomi: "Mana senga!", izoh: "Oilaviy AI multfilm · 22 soniya", rasm: "rasmlar/mana-senga.webp", video: "videolar/mana-senga.mp4", parcha: "videolar/parcha-mana-senga.mp4",
       en: { nomi: "Take That!", izoh: "AI family cartoon · 22 seconds" } },
+    { nomi: "Hom g'ishtdan shinam uygacha", izoh: "Uy uchun 3D dizayn loyihasi · 30 soniya", rasm: "rasmlar/uy-3d-dizayn.webp", video: "videolar/uy-3d-dizayn.mp4", parcha: "videolar/parcha-uy-3d-dizayn.mp4",
+      en: { nomi: "From Bare Brick to Cozy Home", izoh: "3D home design project · 30 seconds" } },
   ],
 
   // Paketlar va narxlar. Narxni o'zgartirish uchun "narx" ni almashtiring.
