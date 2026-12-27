@@ -35,6 +35,8 @@ const SAYT = {
       en: { nomi: "3 Photo Mistakes", izoh: "Useful tip · 13 seconds" } },
     { nomi: "Band!", izoh: "Oilaviy AI multfilm · 15 soniya", rasm: "rasmlar/band-2027.webp", video: "videolar/band-2027.mp4", parcha: "videolar/parcha-band-2027.mp4",
       en: { nomi: "Taken!", izoh: "AI family cartoon · 15 seconds" } },
+    { nomi: "Shirr!", izoh: "Oilaviy AI multfilm · 23 soniya", rasm: "rasmlar/shirr.webp", video: "videolar/shirr.mp4", parcha: "videolar/parcha-shirr.mp4",
+      en: { nomi: "Crinkle!", izoh: "AI family cartoon · 23 seconds" } },
   ],
 
   // Paketlar va narxlar. Narxni o'zgartirish uchun "narx" ni almashtiring.
