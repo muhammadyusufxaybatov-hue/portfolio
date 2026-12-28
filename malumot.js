@@ -43,6 +43,8 @@ const SAYT = {
       en: { nomi: "From Bare Brick to Cozy Home", izoh: "3D home design project · 30 seconds" } },
     { nomi: "Yiqildim!", izoh: "Oilaviy AI multfilm · 21 soniya", rasm: "rasmlar/yiqildim.webp", video: "videolar/yiqildim.mp4", parcha: "videolar/parcha-yiqildim.mp4",
       en: { nomi: "I Fell!", izoh: "AI family cartoon · 21 seconds" } },
+    { nomi: "Oddiy videodan reklama", izoh: "Uy Bozor uchun montaj · asl va keyin · 19 soniya", rasm: "rasmlar/uybozor-montaj.webp", video: "videolar/uybozor-montaj.mp4", parcha: "videolar/parcha-uybozor-montaj.mp4",
+      en: { nomi: "From Raw Clip to Ad", izoh: "Editing for Uy Bozor · before and after · 19 seconds" } },
   ],
 
   // Paketlar va narxlar. Narxni o'zgartirish uchun "narx" ni almashtiring.
