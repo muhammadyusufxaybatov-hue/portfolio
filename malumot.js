@@ -45,6 +45,8 @@ const SAYT = {
       en: { nomi: "I Fell!", izoh: "AI family cartoon · 21 seconds" } },
     { nomi: "Oddiy videodan reklama", izoh: "Uy Bozor uchun montaj · asl va keyin · 19 soniya", rasm: "rasmlar/uybozor-montaj.webp", video: "videolar/uybozor-montaj.mp4", parcha: "videolar/parcha-uybozor-montaj.mp4",
       en: { nomi: "From Raw Clip to Ad", izoh: "Editing for Uy Bozor · before and after · 19 seconds" } },
+    { nomi: "Meniki!", izoh: "Oilaviy AI multfilm · 16 soniya", rasm: "rasmlar/meniki.webp", video: "videolar/meniki.mp4", parcha: "videolar/parcha-meniki.mp4",
+      en: { nomi: "Mine!", izoh: "AI family cartoon · 16 seconds" } },
   ],
 
   // Paketlar va narxlar. Narxni o'zgartirish uchun "narx" ni almashtiring.
