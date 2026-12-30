@@ -61,16 +61,12 @@ const SAYT = {
       en: { nomi: "Imzo Glass: Factory Story", izoh: "AI ad Reels · 1 minute" } },
     { nomi: "Jonli reklama posteri", izoh: "Imzo Glass uchun · 10 soniya", rasm: "rasmlar/imzo-poster.webp", video: "videolar/imzo-poster.mp4", parcha: "videolar/parcha-imzo-poster.mp4",
       en: { nomi: "Living Ad Poster", izoh: "For Imzo Glass · 10 seconds" } },
-    { nomi: "Hamkorlarga rahmat", izoh: "Imzo Glass uchun AI murojaat · 8 soniya", rasm: "rasmlar/imzo-rahmat.webp", video: "videolar/imzo-rahmat.mp4", parcha: "videolar/parcha-imzo-rahmat.mp4",
-      en: { nomi: "Thank You, Partners", izoh: "AI address for Imzo Glass · 8 seconds" } },
     { nomi: "Uchib ketgan kepka", izoh: "AI multfilm · 10 soniya", rasm: "rasmlar/kepka.webp", video: "videolar/kepka.mp4", parcha: "videolar/parcha-kepka.mp4",
       en: { nomi: "The Runaway Cap", izoh: "AI cartoon · 10 seconds" } },
     { nomi: "Sehrli o'rmon", izoh: "AI multfilm · 10 soniya", rasm: "rasmlar/sehrli-ormon.webp", video: "videolar/sehrli-ormon.mp4", parcha: "videolar/parcha-sehrli-ormon.mp4",
       en: { nomi: "Magic Forest", izoh: "AI cartoon · 10 seconds" } },
     { nomi: "Orzu qilgan hayotim", izoh: "AI Reels · 10 soniya", rasm: "rasmlar/orzu.webp", video: "videolar/orzu.mp4", parcha: "videolar/parcha-orzu.mp4",
       en: { nomi: "The Life I Dreamed Of", izoh: "AI Reels · 10 seconds" } },
-    { nomi: "Tekshiruv bor!", izoh: "Hazil AI sahna · 4 soniya", rasm: "rasmlar/tekshiruv-bor.webp", video: "videolar/tekshiruv-bor.mp4", parcha: "videolar/parcha-tekshiruv-bor.mp4",
-      en: { nomi: "Inspection!", izoh: "Funny AI scene · 4 seconds" } },
   ],
 
   // Paketlar va narxlar. Narxni o'zgartirish uchun "narx" ni almashtiring.
